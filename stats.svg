@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="120">
+  <rect width="100%" height="100%" fill="#0d1117"/>
+  <text x="20" y="40" fill="#58a6ff" font-size="20">
+    GitHub Stats
+  </text>
+  <text x="20" y="80" fill="#c9d1d9" font-size="16">
+    User: HassanFirouzi
+  </text>
+</svg>
